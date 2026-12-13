@@ -4,7 +4,7 @@
 <!-- 1. UNIFIED MASTER COMMAND DECK (MAIN PROFILE & ABOUT ME)              -->
 <!-- ===================================================================== -->
 
-<img src="./assets/master_command_deck.svg" width="900" alt="Utkarsh Manoj Pandey — Master Command Console" />
+<img src="./assets/master_command_deck_isometric.svg" width="900" alt="Utkarsh Manoj Pandey — Master Command Console" />
 
 <br/><br/>
 
