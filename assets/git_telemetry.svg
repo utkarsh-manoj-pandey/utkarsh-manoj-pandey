@@ -1,56 +1,71 @@
 <svg width="440" height="195" viewBox="0 0 440 195" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="tBg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0a0f1c" />
-      <stop offset="100%" stop-color="#04060c" />
+    <linearGradient id="gunmetalCard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111114" />
+      <stop offset="100%" stop-color="#0a0a0d" />
     </linearGradient>
+
+    <linearGradient id="brassSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4a853" stop-opacity="0" />
+      <stop offset="50%" stop-color="#d4a853" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#d4a853" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="microGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.5" fill="#ffffff" fill-opacity="0.045" />
+    </pattern>
   </defs>
 
   <style>
-    @keyframes led { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
-    .live { animation: led 1.6s infinite ease-in-out; }
-    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    .mono { font-family: "SF Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", Roboto, sans-serif; }
   </style>
 
   <!-- Frame -->
-  <rect x="0" y="0" width="440" height="195" rx="10" fill="url(#tBg)" stroke="#1e293b" stroke-width="0.8" />
+  <rect x="0.5" y="0.5" width="439" height="194" rx="12" fill="url(#gunmetalCard)" stroke="#222228" stroke-width="1" />
+  <rect x="1" y="1" width="438" height="193" rx="11.5" fill="url(#microGrid)" />
 
   <!-- Header -->
-  <rect x="0" y="0" width="440" height="30" rx="10" fill="#050911" fill-opacity="0.97" />
-  <line x1="0" y1="30" x2="440" y2="30" stroke="#1e293b" stroke-width="0.8" />
+  <text x="18" y="21" class="mono" font-size="8.5" fill="#d4a853" font-weight="700" letter-spacing="1.2">SYSTEMS TELEMETRY · GIT OPS</text>
+  <text x="400" y="21" class="mono" font-size="8" fill="#6ee7b7" text-anchor="end" font-weight="600">ACTIVE</text>
 
-  <circle cx="14" cy="15" r="3" fill="#ef4444" />
-  <circle cx="26" cy="15" r="3" fill="#f59e0b" />
-  <circle cx="38" cy="15" r="3" fill="#10b981" />
-
-  <text x="52" y="19" class="mono" font-size="9.5" fill="#475569" font-weight="600">SYSTEMS_TELEMETRY // GIT OPS</text>
-  <circle cx="420" cy="15" r="2.5" fill="#10b981" class="live" />
-  <text x="410" y="19" class="mono" font-size="8" fill="#10b981" text-anchor="end" font-weight="600">ACTIVE</text>
+  <!-- Synchronized 12s Horological Chronometer -->
+  <g transform="translate(418, 17)">
+    <circle r="7" stroke="#27272a" stroke-width="0.9" />
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite" />
+      <line x1="0" y1="1.5" x2="0" y2="-5.5" stroke="#d4a853" stroke-width="1.1" stroke-linecap="round" />
+    </g>
+    <circle r="1.3" fill="#f5f5f7" />
+  </g>
+  <line x1="18" y1="32" x2="422" y2="32" stroke="#1b1b20" stroke-width="1" />
 
   <!-- Metrics -->
-  <g transform="translate(16, 44)">
+  <g transform="translate(18, 46)">
     <!-- Row 1 -->
-    <text y="12" class="mono" font-size="9" fill="#475569">ARCHITECTURE SCOPE:</text>
-    <text x="148" y="12" class="mono" font-size="9.5" fill="#f1f5f9" font-weight="600">5 Flagship Systems</text>
+    <text y="12" class="mono" font-size="8.5" fill="#71717a">ARCHITECTURE SCOPE</text>
+    <text x="148" y="12" class="sans" font-size="11" fill="#f5f5f7" font-weight="600">7 Flagship Systems</text>
 
     <!-- Row 2 -->
-    <text y="34" class="mono" font-size="9" fill="#475569">HARDWARE TRACK:</text>
-    <text x="148" y="34" class="mono" font-size="9.5" fill="#f59e0b" font-weight="600">32-Bit RV32I Core &amp; RTL</text>
+    <text y="34" class="mono" font-size="8.5" fill="#71717a">SILICON &amp; ISA</text>
+    <text x="148" y="34" class="mono" font-size="9.5" fill="#d4a853" font-weight="600">Nucleus V1 · Manuscript ISA</text>
 
     <!-- Row 3 -->
-    <text y="56" class="mono" font-size="9" fill="#475569">SYSTEMS RUNTIMES:</text>
-    <text x="148" y="56" class="mono" font-size="9.5" fill="#38bdf8" font-weight="600">Rust, Modern C++20, Python</text>
+    <text y="56" class="mono" font-size="8.5" fill="#71717a">KERNEL &amp; RUNTIMES</text>
+    <text x="148" y="56" class="mono" font-size="9.5" fill="#7dd3fc" font-weight="600">Plasma RTOS · Rust · C++20</text>
 
     <!-- Row 4 -->
-    <text y="78" class="mono" font-size="9" fill="#475569">DATA INTEGRITY:</text>
-    <text x="148" y="78" class="mono" font-size="9.5" fill="#10b981" font-weight="600">Local-First · Zero Telemetry</text>
+    <text y="78" class="mono" font-size="8.5" fill="#71717a">DATA INTEGRITY</text>
+    <text x="148" y="78" class="mono" font-size="9.5" fill="#6ee7b7" font-weight="600">Local-First · Zero Telemetry</text>
 
-    <!-- Bottom Box -->
-    <g transform="translate(0, 96)">
-      <rect width="408" height="28" rx="5" fill="#060c18" stroke="#1e293b" stroke-width="0.7" />
-      <text x="10" y="18" class="mono" font-size="8.5" fill="#64748b">
-        <tspan fill="#38bdf8">CI/CD: Actions</tspan> · <tspan fill="#94a3b8">POSIX Linux</tspan> · <tspan fill="#a78bfa">Daily Sync</tspan> · <tspan fill="#10b981">Build: Passing</tspan>
+    <!-- Bottom Telemetry Strip -->
+    <g transform="translate(0, 100)">
+      <rect width="404" height="28" rx="6" fill="#060608" stroke="#1e1e24" stroke-width="0.9" />
+      <rect x="0" y="0" width="76" height="1.5" fill="url(#brassSweep)">
+        <animate attributeName="x" values="0; 328; 0" dur="5.5s" repeatCount="indefinite" />
+      </rect>
+      <text x="12" y="17.5" class="mono" font-size="8.2" fill="#71717a">
+        <tspan fill="#7dd3fc">CI/CD: Actions</tspan> · <tspan fill="#a1a1aa">POSIX</tspan> · <tspan fill="#d4a853">VHDL RTL</tspan> · <tspan fill="#6ee7b7">Build: Passing</tspan>
       </text>
     </g>
   </g>
