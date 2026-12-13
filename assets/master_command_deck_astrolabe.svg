@@ -1,0 +1,625 @@
+<svg width="960" height="1950" viewBox="0 0 960 1950" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- =============================================================== -->
+    <!-- HOROLOGICAL ASTROLABE & OBSERVATORY SURFACE SYSTEM              -->
+    <!-- =============================================================== -->
+    <radialGradient id="observatoryGlow" cx="50%" cy="19%" r="42%">
+      <stop offset="0%" stop-color="#d4a853" stop-opacity="0.11" />
+      <stop offset="48%" stop-color="#7dd3fc" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#050507" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="brassHeadline" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="68%" stop-color="#f4f4f5" />
+      <stop offset="100%" stop-color="#a1a1aa" />
+    </linearGradient>
+
+    <linearGradient id="gunmetalCard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111114" />
+      <stop offset="100%" stop-color="#0a0a0d" />
+    </linearGradient>
+
+    <linearGradient id="brassBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4a853" stop-opacity="0" />
+      <stop offset="50%" stop-color="#d4a853" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#d4a853" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Viewport Clips -->
+    <clipPath id="horizonWaveClip">
+      <rect x="0" y="0" width="840" height="72" rx="6" />
+    </clipPath>
+    <clipPath id="drumClip">
+      <rect x="0" y="0" width="120" height="76" rx="4" />
+    </clipPath>
+    <clipPath id="plasmaMiniClip">
+      <rect x="0" y="0" width="242" height="20" rx="3" />
+    </clipPath>
+
+    <!-- Precision Celestial Drafting Grid -->
+    <pattern id="celestialGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.55" fill="#ffffff" fill-opacity="0.05" />
+    </pattern>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: "SF Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <!-- ================================================================= -->
+  <!-- OBSIDIAN OBSERVATORY CANVAS                                       -->
+  <!-- ================================================================= -->
+  <rect width="960" height="1950" fill="#050507" />
+  <rect width="960" height="1950" fill="url(#celestialGrid)" />
+  <rect width="960" height="780" fill="url(#observatoryGlow)" />
+
+  <!-- ================================================================= -->
+  <!-- TOP HOROLOGICAL BEZEL (y: 0–46)                                   -->
+  <!-- ================================================================= -->
+  <text x="40" y="28" class="sans" font-size="11.5" font-weight="600" fill="#f5f5f7" letter-spacing="0.4">Utkarsh Manoj Pandey</text>
+  <text x="480" y="28" class="mono" font-size="9" fill="#52525b" text-anchor="middle" letter-spacing="1.8">SYSTEMS &amp; SILICON OBSERVATORY</text>
+  <text x="892" y="28" class="mono" font-size="9" fill="#86868b" text-anchor="end">MUMBAI · 19.07°N</text>
+
+  <!-- 12s Sweep Chronometer Indicator -->
+  <g transform="translate(912, 24)">
+    <circle r="9" stroke="#27272a" stroke-width="0.9" />
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite" />
+      <line x1="0" y1="2" x2="0" y2="-7.5" stroke="#d4a853" stroke-width="1.1" stroke-linecap="round" />
+    </g>
+    <circle r="1.5" fill="#f5f5f7" />
+  </g>
+  <line x1="40" y1="46" x2="920" y2="46" stroke="#1b1b1f" stroke-width="1" />
+
+  <!-- ================================================================= -->
+  <!-- 1. HERO + MECHANICAL SILICON ASTROLABE (y: 78–562)                -->
+  <!-- ================================================================= -->
+  <g transform="translate(480, 90)" text-anchor="middle">
+    <text x="0" y="0" class="mono" font-size="10" font-weight="700" fill="#d4a853" letter-spacing="2.6">HOROLOGICAL ARCHITECTURE · SILICON TO KERNEL</text>
+    <text x="0" y="48" class="sans" font-size="46" font-weight="700" fill="url(#brassHeadline)" letter-spacing="-1.5">Utkarsh Manoj Pandey</text>
+    <text x="0" y="76" class="sans" font-size="14" fill="#86868b">
+      Orchestrating <tspan fill="#d4a853" font-weight="500">Nucleus V1</tspan> silicon, <tspan fill="#7dd3fc" font-weight="500">Manuscript</tspan> ISA, <tspan fill="#6ee7b7" font-weight="500">Plasma</tspan> RTOS &amp; sovereign systems.
+    </text>
+  </g>
+
+  <!-- THE ASTROLABE & KEPLERIAN SILICON ORRERY (cx=480, cy=368) -->
+  <g transform="translate(480, 368)">
+    <!-- Harmonic Clock Waves Expanding from Core -->
+    <circle r="44" stroke="#d4a853" stroke-width="0.7" fill="none" opacity="0">
+      <animate attributeName="r" values="44; 178" dur="4.8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.38; 0" dur="4.8s" repeatCount="indefinite" />
+    </circle>
+    <circle r="44" stroke="#7dd3fc" stroke-width="0.7" fill="none" opacity="0">
+      <animate attributeName="r" values="44; 178" dur="4.8s" begin="2.4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.32; 0" dur="4.8s" begin="2.4s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Outer 360-Degree Brass Bezel (32s rotation) -->
+    <circle r="184" stroke="#1e1e24" stroke-width="1" />
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="32s" repeatCount="indefinite" />
+      <circle r="176" stroke="#2d2d35" stroke-width="1" stroke-dasharray="1.5 7.72" />
+      <line x1="0" y1="-184" x2="0" y2="-170" stroke="#d4a853" stroke-width="1.4" />
+      <line x1="184" y1="0" x2="170" y2="0" stroke="#d4a853" stroke-width="1.4" />
+      <line x1="0" y1="184" x2="0" y2="170" stroke="#d4a853" stroke-width="1.4" />
+      <line x1="-184" y1="0" x2="-170" y2="0" stroke="#d4a853" stroke-width="1.4" />
+    </g>
+
+    <!-- Eccentric Tilted Elliptical Orbit 1 (MANUSCRIPT ISA - Sapphire, 10s) -->
+    <g transform="rotate(-18)">
+      <ellipse rx="164" ry="92" stroke="#7dd3fc" stroke-opacity="0.26" stroke-width="1" fill="none" />
+      <g transform="translate(164, 0)">
+        <circle r="4.5" fill="#050507" stroke="#7dd3fc" stroke-width="1.5">
+          <animateMotion dur="10s" repeatCount="indefinite" path="M 0 0 A 164 92 0 1 1 -328 0 A 164 92 0 1 1 0 0" />
+        </circle>
+        <circle r="1.8" fill="#7dd3fc">
+          <animateMotion dur="10s" repeatCount="indefinite" path="M 0 0 A 164 92 0 1 1 -328 0 A 164 92 0 1 1 0 0" />
+        </circle>
+      </g>
+    </g>
+
+    <!-- Eccentric Tilted Elliptical Orbit 2 (PLASMA RTOS - Sage, 8s) -->
+    <g transform="rotate(24)">
+      <ellipse rx="142" ry="76" stroke="#6ee7b7" stroke-opacity="0.26" stroke-width="1" fill="none" />
+      <g transform="translate(-142, 0)">
+        <circle r="4.5" fill="#050507" stroke="#6ee7b7" stroke-width="1.5">
+          <animateMotion dur="8s" repeatCount="indefinite" path="M 0 0 A 142 76 0 1 0 284 0 A 142 76 0 1 0 0 0" />
+        </circle>
+        <circle r="1.8" fill="#6ee7b7">
+          <animateMotion dur="8s" repeatCount="indefinite" path="M 0 0 A 142 76 0 1 0 284 0 A 142 76 0 1 0 0 0" />
+        </circle>
+      </g>
+    </g>
+
+    <!-- Middle Brass Escapement & Vernier Ring (18s counter-clockwise) -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="18s" repeatCount="indefinite" />
+      <circle r="110" stroke="#2a2a32" stroke-width="1" />
+      <circle r="102" stroke="#d4a853" stroke-opacity="0.38" stroke-width="1" stroke-dasharray="3 9" />
+      <path d="M 0 -110 A 110 110 0 0 1 78 -78" stroke="#d4a853" stroke-width="1.8" fill="none" />
+      <path d="M 0 110 A 110 110 0 0 1 -78 78" stroke="#7dd3fc" stroke-width="1.5" fill="none" />
+    </g>
+
+    <!-- Inner Rotating Reticle Ring (11s clockwise) -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="11s" repeatCount="indefinite" />
+      <circle r="66" stroke="#3f3f46" stroke-width="0.9" stroke-dasharray="18 12" />
+      <circle cx="66" cy="0" r="2.2" fill="#d4a853" />
+      <circle cx="-66" cy="0" r="2.2" fill="#6ee7b7" />
+    </g>
+
+    <!-- Central Core: NUCLEUS V1 -->
+    <circle r="44" fill="#0b0b0e" stroke="#d4a853" stroke-width="1.2" />
+    <circle r="36" stroke="#d4a853" stroke-opacity="0.3" stroke-width="0.8" />
+    <text y="-3" class="sans" font-size="10.5" fill="#f5f5f7" text-anchor="middle" font-weight="700" letter-spacing="0.6">NUCLEUS</text>
+    <text y="11" class="mono" font-size="8" fill="#d4a853" text-anchor="middle" font-weight="700">V1 CORE</text>
+  </g>
+
+  <!-- LEFT & RIGHT OBSERVATORY PILLARS WIRED TO ASTROLABE -->
+  <!-- Left Top: MANUSCRIPT ISA -->
+  <g>
+    <path d="M 314 288 L 266 248 H 220" stroke="#24242a" stroke-width="1" fill="none" />
+    <g transform="translate(314, 288)">
+      <circle r="2.4" fill="#7dd3fc">
+        <animateMotion dur="3.6s" repeatCount="indefinite" path="M 0 0 L -48 -40 H -94" />
+      </circle>
+    </g>
+    <rect x="40" y="218" width="180" height="62" rx="10" fill="url(#gunmetalCard)" stroke="#232329" stroke-width="1" />
+    <text x="56" y="240" class="mono" font-size="8.5" fill="#7dd3fc" font-weight="700">01 · INSTRUCTION SET</text>
+    <text x="56" y="262" class="sans" font-size="15" fill="#f5f5f7" font-weight="700">Manuscript ISA</text>
+  </g>
+
+  <!-- Left Bottom: PLASMA RTOS -->
+  <g>
+    <path d="M 314 448 L 266 488 H 220" stroke="#24242a" stroke-width="1" fill="none" />
+    <g transform="translate(314, 448)">
+      <circle r="2.4" fill="#6ee7b7">
+        <animateMotion dur="4.2s" begin="1s" repeatCount="indefinite" path="M 0 0 L -48 40 H -94" />
+      </circle>
+    </g>
+    <rect x="40" y="456" width="180" height="62" rx="10" fill="url(#gunmetalCard)" stroke="#232329" stroke-width="1" />
+    <text x="56" y="478" class="mono" font-size="8.5" fill="#6ee7b7" font-weight="700">03 · REAL-TIME KERNEL</text>
+    <text x="56" y="500" class="sans" font-size="15" fill="#f5f5f7" font-weight="700">Plasma RTOS</text>
+  </g>
+
+  <!-- Right Center: NUCLEUS V1 SoC -->
+  <g>
+    <path d="M 664 368 H 740" stroke="#24242a" stroke-width="1" fill="none" />
+    <g transform="translate(664, 368)">
+      <circle r="2.4" fill="#d4a853">
+        <animateMotion dur="3.0s" begin="0.5s" repeatCount="indefinite" path="M 0 0 H 76" />
+      </circle>
+    </g>
+    <rect x="740" y="334" width="180" height="68" rx="10" fill="url(#gunmetalCard)" stroke="#232329" stroke-width="1" />
+    <text x="756" y="356" class="mono" font-size="8.5" fill="#d4a853" font-weight="700">02 · SILICON SoC</text>
+    <text x="756" y="378" class="sans" font-size="15" fill="#f5f5f7" font-weight="700">Nucleus V1</text>
+    <text x="756" y="393" class="mono" font-size="8" fill="#71717a">VHDL RTL · FPGA</text>
+  </g>
+
+  <!-- ================================================================= -->
+  <!-- 2. SLOW HARMONIC INTERFERENCE HORIZON (y: 580–690)                -->
+  <!-- ================================================================= -->
+  <g transform="translate(40, 580)">
+    <rect width="880" height="106" rx="12" fill="url(#gunmetalCard)" stroke="#222228" stroke-width="1" />
+    <text x="20" y="22" class="mono" font-size="8.5" fill="#d4a853" font-weight="700" letter-spacing="1.4">HARMONIC CLOCK &amp; INTERFEROMETER HORIZON</text>
+    <text x="860" y="22" class="mono" font-size="8" fill="#71717a" text-anchor="end">PHASE LOCKED</text>
+
+    <g transform="translate(20, 28)">
+      <g clip-path="url(#horizonWaveClip)">
+        <line x1="0" y1="36" x2="840" y2="36" stroke="#18181c" stroke-width="0.8" />
+        <!-- Wave 1: Brass Fundamental (5.5s) -->
+        <path d="M -240 36 Q -180 6 -120 36 T 0 36 T 120 36 T 240 36 T 360 36 T 480 36 T 600 36 T 720 36 T 840 36 T 960 36 T 1080 36"
+              stroke="#d4a853" stroke-width="1.2" fill="none" opacity="0.80">
+          <animateTransform attributeName="transform" type="translate" from="0 0" to="240 0" dur="5.5s" repeatCount="indefinite" />
+        </path>
+        <!-- Wave 2: Sapphire Counter-Harmonic (7.5s) -->
+        <path d="M -200 36 Q -150 62 -100 36 T 0 36 T 100 36 T 200 36 T 300 36 T 400 36 T 500 36 T 600 36 T 700 36 T 800 36 T 900 36 T 1000 36 T 1100 36"
+              stroke="#7dd3fc" stroke-width="1.1" fill="none" opacity="0.70">
+          <animateTransform attributeName="transform" type="translate" from="0 0" to="-200 0" dur="7.5s" repeatCount="indefinite" />
+        </path>
+        <!-- Wave 3: Sage Sub-Harmonic (9.5s) -->
+        <path d="M -320 36 Q -240 16 -160 36 T 0 36 T 160 36 T 320 36 T 480 36 T 640 36 T 800 36 T 960 36 T 1120 36"
+              stroke="#6ee7b7" stroke-width="1" fill="none" opacity="0.55">
+          <animateTransform attributeName="transform" type="translate" from="0 0" to="320 0" dur="9.5s" repeatCount="indefinite" />
+        </path>
+      </g>
+    </g>
+  </g>
+
+  <!-- ================================================================= -->
+  <!-- 3. HOROLOGICAL SYSTEM COMPLICATIONS (y: 716–1432)                 -->
+  <!-- ================================================================= -->
+  <g transform="translate(40, 716)">
+    <text x="0" y="18" class="sans" font-size="22" font-weight="700" fill="#f5f5f7" letter-spacing="-0.4">Architectural Complications</text>
+    <text x="880" y="18" class="mono" font-size="9" fill="#71717a" text-anchor="end">07 KINETIC INSTRUMENTS</text>
+
+    <!-- ROW 1: SILICON TRIO (3 x 282px, gap 17px, y: 36..270, h: 234) -->
+    <!-- 01: NUCLEUS V1 (3-Axis Gimbal + Live Silicon Bus Handshake) -->
+    <g transform="translate(0, 36)">
+      <rect width="282" height="234" rx="12" fill="url(#gunmetalCard)" stroke="#222228" stroke-width="1" />
+      <text x="20" y="26" class="mono" font-size="8.5" fill="#d4a853" font-weight="700">01 · CPU SoC</text>
+      <text x="20" y="50" class="sans" font-size="20" fill="#f5f5f7" font-weight="700">Nucleus V1</text>
+
+      <!-- Multi-Axis Gyroscopic Gimbal + Orbiting Bus Nodes -->
+      <g transform="translate(216, 54)">
+        <circle r="32" fill="#060608" stroke="#222228" stroke-width="1" />
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="10s" repeatCount="indefinite" />
+          <circle r="27" stroke="#2e2e36" stroke-width="0.9" stroke-dasharray="4 6" />
+          <circle cx="27" cy="0" r="2" fill="#d4a853" />
+          <circle cx="-27" cy="0" r="2" fill="#7dd3fc" />
+        </g>
+        <ellipse rx="24" ry="10" stroke="#d4a853" stroke-opacity="0.8" stroke-width="1.1" fill="none">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5.5s" repeatCount="indefinite" />
+        </ellipse>
+        <ellipse rx="24" ry="10" stroke="#f5f5f7" stroke-opacity="0.45" stroke-width="0.9" fill="none">
+          <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="7.5s" repeatCount="indefinite" />
+        </ellipse>
+        <rect x="-6" y="-6" width="12" height="12" rx="2.5" fill="#18140c" stroke="#d4a853" stroke-width="1">
+          <animate attributeName="stroke-opacity" values="0.6; 1; 0.6" dur="2.5s" repeatCount="indefinite" />
+        </rect>
+      </g>
+
+      <text x="20" y="106" class="sans" font-size="12" fill="#d4d4d8" font-weight="600">Custom 32-Bit Silicon Core</text>
+      <text x="20" y="126" class="sans" font-size="11" fill="#86868b">VHDL RTL core, boot ROM, SRAM,</text>
+      <text x="20" y="143" class="sans" font-size="11" fill="#86868b">UART/SPI/I²C, IRQ &amp; FPGA target.</text>
+
+      <!-- Live Bus Handshake Trace -->
+      <g transform="translate(20, 162)">
+        <rect width="242" height="16" rx="4" fill="#060608" stroke="#1b1b20" stroke-width="0.8" />
+        <text x="8" y="11" class="mono" font-size="7" fill="#71717a">REQ</text>
+        <line x1="34" y1="8" x2="206" y2="8" stroke="#27272a" stroke-width="1" />
+        <g transform="translate(34, 8)">
+          <circle r="2.2" fill="#d4a853">
+            <animateMotion dur="2.4s" repeatCount="indefinite" path="M 0 0 H 172 H 0" />
+          </circle>
+        </g>
+        <text x="234" y="11" class="mono" font-size="7" fill="#d4a853" text-anchor="end">ACK</text>
+      </g>
+
+      <line x1="20" y1="192" x2="262" y2="192" stroke="#1b1b20" stroke-width="0.9" />
+      <text x="20" y="214" class="mono" font-size="9" fill="#a1a1aa">VHDL RTL · Manuscript ISA · Planned</text>
+    </g>
+
+    <!-- 02: MANUSCRIPT (Ephemeris Opcode Drum + Clean Highlight Band) -->
+    <g transform="translate(299, 36)">
+      <rect width="282" height="234" rx="12" fill="url(#gunmetalCard)" stroke="#222228" stroke-width="1" />
+      <text x="20" y="26" class="mono" font-size="8.5" fill="#7dd3fc" font-weight="700">02 · INSTRUCTION SET</text>
+      <text x="20" y="50" class="sans" font-size="18.5" fill="#f5f5f7" font-weight="700">Manuscript</text>
+
+      <!-- Vertical Scrolling Opcode Drum -->
+      <g transform="translate(142, 18)">
+        <rect width="120" height="76" rx="4" fill="#060608" stroke="#1e1e24" stroke-width="0.9" />
+        <!-- Active Row Highlight Band (cleanly frames middle row without crossing text) -->
+        <rect x="4" y="27" width="112" height="16" rx="2.5" fill="#d4a853" fill-opacity="0.10" stroke="#d4a853" stroke-opacity="0.35" stroke-width="0.7" />
+        <g clip-path="url(#drumClip)" class="mono" font-size="8">
+          <g>
+            <animateTransform attributeName="transform" type="translate" from="0 0" to="0 -64" dur="5.2s" repeatCount="indefinite" />
+            <text x="10" y="21" fill="#71717a">0x00  <tspan fill="#7dd3fc">LDI R1</tspan></text>
+            <text x="10" y="37" fill="#71717a">0x04  <tspan fill="#f5f5f7">ADD R2</tspan></text>
+            <text x="10" y="53" fill="#71717a">0x08  <tspan fill="#6ee7b7">STR [R0]</tspan></text>
+            <text x="10" y="69" fill="#71717a">0x0C  <tspan fill="#d4a853">SYS #0</tspan></text>
+            <text x="10" y="85" fill="#71717a">0x10  <tspan fill="#7dd3fc">LDI R1</tspan></text>
+            <text x="10" y="101" fill="#71717a">0x14  <tspan fill="#f5f5f7">ADD R2</tspan></text>
+            <text x="10" y="117" fill="#71717a">0x18  <tspan fill="#6ee7b7">STR [R0]</tspan></text>
+            <text x="10" y="133" fill="#71717a">0x1C  <tspan fill="#d4a853">SYS #0</tspan></text>
+          </g>
+        </g>
+      </g>
+
+      <text x="20" y="106" class="sans" font-size="12" fill="#d4d4d8" font-weight="600">Clean-Slate ISA &amp; Assembler</text>
+      <text x="20" y="126" class="sans" font-size="11" fill="#86868b">Orthogonal registers, trap model,</text>
+      <text x="20" y="143" class="sans" font-size="11" fill="#86868b">custom assembler &amp; ISA simulator.</text>
+
+      <!-- Live 4-Stage Instruction Bit Cadence -->
+      <g transform="translate(20, 162)">
+        <rect width="242" height="16" rx="4" fill="#060608" stroke="#1b1b20" stroke-width="0.8" />
+        <text x="8" y="11" class="mono" font-size="7" fill="#71717a">OP</text>
+        <rect x="28"  y="5" width="42" height="6" rx="2" fill="#7dd3fc"><animate attributeName="opacity" values="0.2; 1; 0.2" dur="2.6s" begin="0.0s" repeatCount="indefinite" /></rect>
+        <rect x="76"  y="5" width="42" height="6" rx="2" fill="#f5f5f7"><animate attributeName="opacity" values="0.2; 1; 0.2" dur="2.6s" begin="0.65s" repeatCount="indefinite" /></rect>
+        <rect x="124" y="5" width="42" height="6" rx="2" fill="#6ee7b7"><animate attributeName="opacity" values="0.2; 1; 0.2" dur="2.6s" begin="1.30s" repeatCount="indefinite" /></rect>
+        <rect x="172" y="5" width="42" height="6" rx="2" fill="#d4a853"><animate attributeName="opacity" values="0.2; 1; 0.2" dur="2.6s" begin="1.95s" repeatCount="indefinite" /></rect>
+        <text x="234" y="11" class="mono" font-size="7" fill="#7dd3fc" text-anchor="end">32B</text>
+      </g>
+
+      <line x1="20" y1="192" x2="262" y2="192" stroke="#1b1b20" stroke-width="0.9" />
+      <text x="20" y="214" class="mono" font-size="9" fill="#a1a1aa">ISA Spec · Toolchain · Planned</text>
+    </g>
+
+    <!-- 03: PLASMA (Dual-Ring Task Regulator + Live RTOS Tick Scope) -->
+    <g transform="translate(598, 36)">
+      <rect width="282" height="234" rx="12" fill="url(#gunmetalCard)" stroke="#222228" stroke-width="1" />
+      <text x="20" y="26" class="mono" font-size="8.5" fill="#6ee7b7" font-weight="700">03 · REAL-TIME OS</text>
+      <text x="20" y="50" class="sans" font-size="20" fill="#f5f5f7" font-weight="700">Plasma</text>
+
+      <!-- Sweeping Task Regulator Dial with 4 Pulsing Nodes -->
+      <g transform="translate(216, 54)">
+        <circle r="32" fill="#060608" stroke="#232329" stroke-width="1" />
+        <circle r="24" stroke="#27272a" stroke-width="1" stroke-dasharray="2 4" />
+        <circle cx="0" cy="-24" r="2.2" fill="#6ee7b7"><animate attributeName="opacity" values="1; 0.25; 1" dur="5.2s" begin="0.0s" repeatCount="indefinite" /></circle>
+        <circle cx="24" cy="0" r="2.2" fill="#7dd3fc"><animate attributeName="opacity" values="0.25; 1; 0.25" dur="5.2s" begin="1.3s" repeatCount="indefinite" /></circle>
+        <circle cx="0" cy="24" r="2.2" fill="#d4a853"><animate attributeName="opacity" values="0.25; 1; 0.25" dur="5.2s" begin="2.6s" repeatCount="indefinite" /></circle>
+        <circle cx="-24" cy="0" r="2.2" fill="#f5f5f7"><animate attributeName="opacity" values="0.25; 1; 0.25" dur="5.2s" begin="3.9s" repeatCount="indefinite" /></circle>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5.2s" repeatCount="indefinite" />
+          <line x1="0" y1="4" x2="0" y2="-22" stroke="#6ee7b7" stroke-width="1.3" stroke-linecap="round" />
+          <circle cx="0" cy="-22" r="2" fill="#6ee7b7" />
+        </g>
+        <circle r="3" fill="#f5f5f7" />
+      </g>
+
+      <text x="20" y="106" class="sans" font-size="12" fill="#d4d4d8" font-weight="600">Nucleus V1 Real-Time Kernel</text>
+      <text x="20" y="126" class="sans" font-size="11" fill="#86868b">Deterministic priority scheduler,</text>
+      <text x="20" y="143" class="sans" font-size="11" fill="#86868b">IRQ dispatch, IPC &amp; bare-metal HAL.</text>
+
+      <!-- Live Scrolling Micro Tick Pulse -->
+      <g transform="translate(20, 160)">
+        <rect width="242" height="20" rx="4" fill="#060608" stroke="#1b1b20" stroke-width="0.8" />
+        <g clip-path="url(#plasmaMiniClip)">
+          <path d="M -80 12 H -58 L -54 4 L -50 17 L -46 12 H 0 L 4 4 L 8 17 L 12 12 H 58 L 62 4 L 66 17 L 70 12 H 116 L 120 4 L 124 17 L 128 12 H 174 L 178 4 L 182 17 L 186 12 H 232 L 236 4 L 240 17 L 244 12 H 310"
+                stroke="#6ee7b7" stroke-width="1.2" fill="none" stroke-linejoin="round">
+            <animateTransform attributeName="transform" type="translate" from="0 0" to="58 0" dur="2.4s" repeatCount="indefinite" />
+          </path>
+        </g>
+      </g>
+
+      <line x1="20" y1="192" x2="262" y2="192" stroke="#1b1b20" stroke-width="0.9" />
+      <text x="20" y="214" class="mono" font-size="9" fill="#a1a1aa">C · Assembly · Planned</text>
+    </g>
+
+    <!-- ROW 2: SYSTEMS 2x2 (430px x 204px, gap 20px, y: 290..714) -->
+    <!-- 04: NØRVA (Containment Rings + Sweeping Sensor & Deflecting Packet) -->
+    <g transform="translate(0, 290)">
+      <rect width="430" height="202" rx="12" fill="url(#gunmetalCard)" stroke="#222228" stroke-width="1" />
+      <text x="24" y="30" class="mono" font-size="8.5" fill="#7dd3fc" font-weight="700">04 · PRIVACY BROWSER ENGINE</text>
+      <text x="24" y="56" class="sans" font-size="22" fill="#f5f5f7" font-weight="700">NØRVA</text>
+      <text x="24" y="84" class="sans" font-size="12" fill="#86868b">Memory-safe browser with native tracker</text>
+      <text x="24" y="102" class="sans" font-size="12" fill="#86868b">protection &amp; isolated session containers.</text>
+      <line x1="24" y1="162" x2="290" y2="162" stroke="#1b1b20" stroke-width="0.9" />
+      <text x="24" y="182" class="mono" font-size="9.5" fill="#a1a1aa">Rust · Session Isolation · In Development</text>
+
+      <!-- Counter-Rotating Polygonal Containment Rings + Sweeping Sensor -->
+      <g transform="translate(358, 96)">
+        <circle r="44" fill="#060608" stroke="#222228" stroke-width="1" />
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite" />
+          <polygon points="0,-34 29,-17 29,17 0,34 -29,17 -29,-17" stroke="#7dd3fc" stroke-opacity="0.6" stroke-width="1" fill="none" />
+          <circle cx="0" cy="-34" r="2" fill="#7dd3fc" />
+        </g>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="8s" repeatCount="indefinite" />
+          <polygon points="0,-23 20,-11.5 20,11.5 0,23 -20,11.5 -20,-11.5" stroke="#d4a853" stroke-opacity="0.7" stroke-width="1" fill="none" />
+        </g>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4.5s" repeatCount="indefinite" />
+          <path d="M 0 -42 A 42 42 0 0 1 36 -21" stroke="#7dd3fc" stroke-width="1.4" fill="none" />
+        </g>
+        <circle r="6" fill="#060608" stroke="#7dd3fc" stroke-width="1.2">
+          <animate attributeName="r" values="5.5; 7.5; 5.5" dur="3s" repeatCount="indefinite" />
+        </circle>
+      </g>
+    </g>
+
+    <!-- 05: KODAI (Dual-Orb Figure-8 Lemniscate Attractor) -->
+    <g transform="translate(450, 290)">
+      <rect width="430" height="202" rx="12" fill="url(#gunmetalCard)" stroke="#222228" stroke-width="1" />
+      <text x="24" y="30" class="mono" font-size="8.5" fill="#6ee7b7" font-weight="700">05 · AUTONOMOUS CODING AGENT</text>
+      <text x="24" y="56" class="sans" font-size="22" fill="#f5f5f7" font-weight="700">KODAI</text>
+      <text x="24" y="84" class="sans" font-size="12" fill="#86868b">Low-RAM, model-agnostic coding runtime</text>
+      <text x="24" y="102" class="sans" font-size="12" fill="#86868b">with sandboxed deterministic tool calls.</text>
+      <line x1="24" y1="162" x2="290" y2="162" stroke="#1b1b20" stroke-width="0.9" />
+      <text x="24" y="182" class="mono" font-size="9.5" fill="#a1a1aa">Rust · Model-Agnostic · In Development</text>
+
+      <!-- Continuous Infinity Loop (4.5s with trailing echo) -->
+      <g transform="translate(308, 52)">
+        <rect width="100" height="90" rx="10" fill="#060608" stroke="#222228" stroke-width="1" />
+        <path d="M 50 45 C 34 22 14 22 14 45 C 14 68 34 68 50 45 C 66 22 86 22 86 45 C 86 68 66 68 50 45 Z"
+              stroke="#27272a" stroke-width="1.3" fill="none" />
+        <circle cx="28" cy="45" r="3" fill="#7dd3fc">
+          <animate attributeName="r" values="2.2; 4; 2.2" dur="4.5s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="72" cy="45" r="3" fill="#6ee7b7">
+          <animate attributeName="r" values="4; 2.2; 4" dur="4.5s" repeatCount="indefinite" />
+        </circle>
+        <g transform="translate(50, 45)">
+          <circle r="3.4" fill="#6ee7b7">
+            <animateMotion dur="4.5s" repeatCount="indefinite"
+                           path="M 0 0 C -16 -23 -36 -23 -36 0 C -36 23 -16 23 0 0 C 16 -23 36 -23 36 0 C 36 23 16 23 0 0 Z" />
+          </circle>
+          <circle r="2.2" fill="#7dd3fc" opacity="0.7">
+            <animateMotion dur="4.5s" begin="0.22s" repeatCount="indefinite"
+                           path="M 0 0 C -16 -23 -36 -23 -36 0 C -36 23 -16 23 0 0 C 16 -23 36 -23 36 0 C 36 23 16 23 0 0 Z" />
+          </circle>
+        </g>
+      </g>
+    </g>
+
+    <!-- ROW 3: VECTRA + PERSONAL SPACE (y: 512..714) -->
+    <!-- 06: VECTRA (Fluid Harmonic Kinetic Sculpture Bars) -->
+    <g transform="translate(0, 512)">
+      <rect width="430" height="202" rx="12" fill="url(#gunmetalCard)" stroke="#222228" stroke-width="1" />
+      <text x="24" y="30" class="mono" font-size="8.5" fill="#d4a853" font-weight="700">06 · HIGH-PERF MEDIA SUITE</text>
+      <text x="24" y="56" class="sans" font-size="22" fill="#f5f5f7" font-weight="700">VECTRA</text>
+      <text x="24" y="84" class="sans" font-size="12" fill="#86868b">Hardware-accelerated A/V transcoding,</text>
+      <text x="24" y="102" class="sans" font-size="12" fill="#86868b">demuxing &amp; deep forensic inspection.</text>
+      <line x1="24" y1="162" x2="290" y2="162" stroke="#1b1b20" stroke-width="0.9" />
+      <text x="24" y="182" class="mono" font-size="9.5" fill="#a1a1aa">Modern C++20 · SIMD · In Development</text>
+
+      <!-- Fluid 3.0s Undulating Kinetic Bars -->
+      <g transform="translate(308, 52)">
+        <rect width="100" height="90" rx="10" fill="#060608" stroke="#222228" stroke-width="1" />
+        <g transform="translate(14, 72)">
+          <rect x="0"  y="-16" width="3" height="16" rx="1.5" fill="#d4a853"><animate attributeName="height" values="10; 48; 10" dur="3.0s" begin="0.00s" repeatCount="indefinite" /><animate attributeName="y" values="-10; -48; -10" dur="3.0s" begin="0.00s" repeatCount="indefinite" /></rect>
+          <rect x="8"  y="-24" width="3" height="24" rx="1.5" fill="#f5f5f7"><animate attributeName="height" values="10; 48; 10" dur="3.0s" begin="0.25s" repeatCount="indefinite" /><animate attributeName="y" values="-10; -48; -10" dur="3.0s" begin="0.25s" repeatCount="indefinite" /></rect>
+          <rect x="16" y="-32" width="3" height="32" rx="1.5" fill="#d4a853"><animate attributeName="height" values="10; 48; 10" dur="3.0s" begin="0.50s" repeatCount="indefinite" /><animate attributeName="y" values="-10; -48; -10" dur="3.0s" begin="0.50s" repeatCount="indefinite" /></rect>
+          <rect x="24" y="-40" width="3" height="40" rx="1.5" fill="#7dd3fc"><animate attributeName="height" values="10; 48; 10" dur="3.0s" begin="0.75s" repeatCount="indefinite" /><animate attributeName="y" values="-10; -48; -10" dur="3.0s" begin="0.75s" repeatCount="indefinite" /></rect>
+          <rect x="32" y="-44" width="3" height="44" rx="1.5" fill="#d4a853"><animate attributeName="height" values="10; 48; 10" dur="3.0s" begin="1.00s" repeatCount="indefinite" /><animate attributeName="y" values="-10; -48; -10" dur="3.0s" begin="1.00s" repeatCount="indefinite" /></rect>
+          <rect x="40" y="-36" width="3" height="36" rx="1.5" fill="#f5f5f7"><animate attributeName="height" values="10; 48; 10" dur="3.0s" begin="1.25s" repeatCount="indefinite" /><animate attributeName="y" values="-10; -48; -10" dur="3.0s" begin="1.25s" repeatCount="indefinite" /></rect>
+          <rect x="48" y="-28" width="3" height="28" rx="1.5" fill="#d4a853"><animate attributeName="height" values="10; 48; 10" dur="3.0s" begin="1.50s" repeatCount="indefinite" /><animate attributeName="y" values="-10; -48; -10" dur="3.0s" begin="1.50s" repeatCount="indefinite" /></rect>
+          <rect x="56" y="-20" width="3" height="20" rx="1.5" fill="#6ee7b7"><animate attributeName="height" values="10; 48; 10" dur="3.0s" begin="1.75s" repeatCount="indefinite" /><animate attributeName="y" values="-10; -48; -10" dur="3.0s" begin="1.75s" repeatCount="indefinite" /></rect>
+          <rect x="64" y="-26" width="3" height="26" rx="1.5" fill="#d4a853"><animate attributeName="height" values="10; 48; 10" dur="3.0s" begin="2.00s" repeatCount="indefinite" /><animate attributeName="y" values="-10; -48; -10" dur="3.0s" begin="2.00s" repeatCount="indefinite" /></rect>
+          <rect x="72" y="-34" width="3" height="34" rx="1.5" fill="#f5f5f7"><animate attributeName="height" values="10; 48; 10" dur="3.0s" begin="2.25s" repeatCount="indefinite" /><animate attributeName="y" values="-10; -48; -10" dur="3.0s" begin="2.25s" repeatCount="indefinite" /></rect>
+        </g>
+      </g>
+    </g>
+
+    <!-- 07: PRIVACY-FIRST PERSONAL SPACE (Tourbillon Satellite Vault) -->
+    <g transform="translate(450, 512)">
+      <rect width="430" height="202" rx="12" fill="url(#gunmetalCard)" stroke="#222228" stroke-width="1" />
+      <text x="24" y="30" class="mono" font-size="8.5" fill="#a1a1aa" font-weight="700">07 · LOCAL-FIRST WORKSPACE</text>
+      <text x="24" y="56" class="sans" font-size="18.5" fill="#f5f5f7" font-weight="700">Privacy-First Personal Space</text>
+      <text x="24" y="84" class="sans" font-size="12" fill="#86868b">Offline-first desktop unifying encrypted</text>
+      <text x="24" y="102" class="sans" font-size="12" fill="#86868b">notes, docs vault &amp; zero-leak controls.</text>
+      <line x1="24" y1="162" x2="290" y2="162" stroke="#1b1b20" stroke-width="0.9" />
+      <text x="24" y="182" class="mono" font-size="9.5" fill="#a1a1aa">Python 3.11+ · Vault · In Development</text>
+
+      <!-- Tourbillon Satellite Vault (11s / 7.5s) -->
+      <g transform="translate(358, 96)">
+        <circle r="44" fill="#060608" stroke="#222228" stroke-width="1" />
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="11s" repeatCount="indefinite" />
+          <circle r="33" stroke="#2e2e36" stroke-width="1" stroke-dasharray="6 6" />
+          <circle cx="33" cy="0" r="2.8" fill="#d4a853" />
+          <circle cx="-16.5" cy="28.6" r="2.8" fill="#7dd3fc" />
+          <circle cx="-16.5" cy="-28.6" r="2.8" fill="#6ee7b7" />
+        </g>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="7.5s" repeatCount="indefinite" />
+          <rect x="-13" y="-13" width="26" height="26" rx="5" fill="#0f0f13" stroke="#d4a853" stroke-width="1" />
+        </g>
+        <circle r="4" fill="#f5f5f7">
+          <animate attributeName="r" values="3.5; 5.5; 3.5" dur="3.5s" repeatCount="indefinite" />
+        </circle>
+      </g>
+    </g>
+  </g>
+
+  <!-- ================================================================= -->
+  <!-- 4. SWEEPING CONSTELLATION STACK (y: 1456–1586)                    -->
+  <!-- ================================================================= -->
+  <g transform="translate(40, 1456)">
+    <text x="0" y="18" class="sans" font-size="20" font-weight="700" fill="#f5f5f7" letter-spacing="-0.4">Engineering Stack</text>
+    <text x="880" y="18" class="mono" font-size="9" fill="#71717a" text-anchor="end">HARMONIC BUS</text>
+
+    <!-- 4.8s sweeping light beam across stack -->
+    <line x1="0" y1="36" x2="880" y2="36" stroke="#1e1e24" stroke-width="1" />
+    <rect x="0" y="35" width="140" height="2" fill="url(#brassBeam)">
+      <animate attributeName="x" values="0; 740; 0" dur="4.8s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- 6 Tiles x 140px, gap 8px -->
+    <g transform="translate(0, 48)">
+      <rect x="0" y="0" width="140" height="72" rx="10" fill="url(#gunmetalCard)" stroke="#222228" stroke-width="1" />
+      <rect x="16" y="0" width="108" height="1.5" fill="#7dd3fc"><animate attributeName="opacity" values="0.15; 1; 0.15" dur="4.8s" begin="0.0s" repeatCount="indefinite" /></rect>
+      <text x="16" y="28" class="sans" font-size="13.5" fill="#f5f5f7" font-weight="700">Rust</text>
+      <text x="16" y="47" class="mono" font-size="8.5" fill="#86868b">Systems &amp; Agents</text>
+      <rect x="16" y="58" width="28" height="2.5" rx="1" fill="#7dd3fc"><animate attributeName="width" values="20; 108; 20" dur="4.8s" begin="0.0s" repeatCount="indefinite" /></rect>
+
+      <rect x="148" y="0" width="140" height="72" rx="10" fill="url(#gunmetalCard)" stroke="#222228" stroke-width="1" />
+      <rect x="164" y="0" width="108" height="1.5" fill="#d4a853"><animate attributeName="opacity" values="0.15; 1; 0.15" dur="4.8s" begin="0.4s" repeatCount="indefinite" /></rect>
+      <text x="164" y="28" class="sans" font-size="13.5" fill="#f5f5f7" font-weight="700">Modern C++20</text>
+      <text x="164" y="47" class="mono" font-size="8.5" fill="#86868b">SIMD &amp; Media</text>
+      <rect x="164" y="58" width="28" height="2.5" rx="1" fill="#d4a853"><animate attributeName="width" values="20; 108; 20" dur="4.8s" begin="0.4s" repeatCount="indefinite" /></rect>
+
+      <rect x="296" y="0" width="140" height="72" rx="10" fill="url(#gunmetalCard)" stroke="#222228" stroke-width="1" />
+      <rect x="312" y="0" width="108" height="1.5" fill="#a1a1aa"><animate attributeName="opacity" values="0.15; 1; 0.15" dur="4.8s" begin="0.8s" repeatCount="indefinite" /></rect>
+      <text x="312" y="28" class="sans" font-size="13.5" fill="#f5f5f7" font-weight="700">Python 3.11+</text>
+      <text x="312" y="47" class="mono" font-size="8.5" fill="#86868b">Local Suite</text>
+      <rect x="312" y="58" width="28" height="2.5" rx="1" fill="#a1a1aa"><animate attributeName="width" values="20; 108; 20" dur="4.8s" begin="0.8s" repeatCount="indefinite" /></rect>
+
+      <rect x="444" y="0" width="140" height="72" rx="10" fill="url(#gunmetalCard)" stroke="#222228" stroke-width="1" />
+      <rect x="460" y="0" width="108" height="1.5" fill="#d4a853"><animate attributeName="opacity" values="0.15; 1; 0.15" dur="4.8s" begin="1.2s" repeatCount="indefinite" /></rect>
+      <text x="460" y="28" class="sans" font-size="13.5" fill="#f5f5f7" font-weight="700">VHDL RTL</text>
+      <text x="460" y="47" class="mono" font-size="8.5" fill="#86868b">Nucleus V1 SoC</text>
+      <rect x="460" y="58" width="28" height="2.5" rx="1" fill="#d4a853"><animate attributeName="width" values="20; 108; 20" dur="4.8s" begin="1.2s" repeatCount="indefinite" /></rect>
+
+      <rect x="592" y="0" width="140" height="72" rx="10" fill="url(#gunmetalCard)" stroke="#222228" stroke-width="1" />
+      <rect x="608" y="0" width="108" height="1.5" fill="#7dd3fc"><animate attributeName="opacity" values="0.15; 1; 0.15" dur="4.8s" begin="1.6s" repeatCount="indefinite" /></rect>
+      <text x="608" y="28" class="sans" font-size="13.5" fill="#f5f5f7" font-weight="700">Manuscript</text>
+      <text x="608" y="47" class="mono" font-size="8.5" fill="#86868b">Custom ISA</text>
+      <rect x="608" y="58" width="28" height="2.5" rx="1" fill="#7dd3fc"><animate attributeName="width" values="20; 108; 20" dur="4.8s" begin="1.6s" repeatCount="indefinite" /></rect>
+
+      <rect x="740" y="0" width="140" height="72" rx="10" fill="url(#gunmetalCard)" stroke="#222228" stroke-width="1" />
+      <rect x="756" y="0" width="108" height="1.5" fill="#6ee7b7"><animate attributeName="opacity" values="0.15; 1; 0.15" dur="4.8s" begin="2.0s" repeatCount="indefinite" /></rect>
+      <text x="756" y="28" class="sans" font-size="13.5" fill="#f5f5f7" font-weight="700">Plasma · Linux</text>
+      <text x="756" y="47" class="mono" font-size="8.5" fill="#86868b">RTOS &amp; POSIX</text>
+      <rect x="756" y="58" width="28" height="2.5" rx="1" fill="#6ee7b7"><animate attributeName="width" values="20; 108; 20" dur="4.8s" begin="2.0s" repeatCount="indefinite" /></rect>
+    </g>
+  </g>
+
+  <!-- ================================================================= -->
+  <!-- 5. HOROLOGICAL ACADEMIC COMPLICATIONS (y: 1612–1812)              -->
+  <!-- ================================================================= -->
+  <g transform="translate(40, 1612)">
+    <text x="0" y="18" class="sans" font-size="20" font-weight="700" fill="#f5f5f7" letter-spacing="-0.4">Research &amp; Education</text>
+
+    <!-- M.Sc. Horological Dial -->
+    <g transform="translate(0, 38)">
+      <rect width="430" height="148" rx="12" fill="url(#gunmetalCard)" stroke="#222228" stroke-width="1" />
+      <text x="24" y="34" class="mono" font-size="8.5" fill="#d4a853" font-weight="700">POSTGRADUATE · GRANT WINNER</text>
+      <text x="24" y="62" class="sans" font-size="17" fill="#f5f5f7" font-weight="700">M.Sc. Information Technology</text>
+      <text x="24" y="84" class="sans" font-size="12" fill="#86868b">Mumbai University</text>
+      <text x="24" y="112" class="mono" font-size="9.5" fill="#a1a1aa">Inter-Collegiate Project Grant</text>
+
+      <!-- 10s Sweep Dial + 5.5s Arc (r=38, C=238.76, 87% -> offset 31) -->
+      <g transform="translate(362, 74)">
+        <circle r="46" fill="#060608" stroke="#222228" stroke-width="1" />
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="18s" repeatCount="indefinite" />
+          <circle r="38" stroke="#27272a" stroke-width="1.2" stroke-dasharray="1 3" />
+        </g>
+        <circle r="38" stroke="#d4a853" stroke-width="2.5" stroke-linecap="round" fill="none"
+                stroke-dasharray="238.76" stroke-dashoffset="31" transform="rotate(-90)">
+          <animate attributeName="stroke-dashoffset" values="238.76; 31; 31; 238.76" keyTimes="0; 0.30; 0.88; 1" dur="5.5s" repeatCount="indefinite" />
+        </circle>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="10s" repeatCount="indefinite" />
+          <line x1="0" y1="-34" x2="0" y2="-43" stroke="#d4a853" stroke-width="1.5" />
+        </g>
+        <text y="6" class="sans" font-size="22" fill="#f5f5f7" text-anchor="middle" font-weight="700">8.7</text>
+        <text y="20" class="mono" font-size="7.5" fill="#d4a853" text-anchor="middle">CGPA</text>
+      </g>
+    </g>
+
+    <!-- B.Sc. Horological Dial -->
+    <g transform="translate(450, 38)">
+      <rect width="430" height="148" rx="12" fill="url(#gunmetalCard)" stroke="#222228" stroke-width="1" />
+      <text x="24" y="34" class="mono" font-size="8.5" fill="#7dd3fc" font-weight="700">UNDERGRADUATE · LEADERSHIP</text>
+      <text x="24" y="62" class="sans" font-size="17" fill="#f5f5f7" font-weight="700">B.Sc. Information Technology</text>
+      <text x="24" y="84" class="sans" font-size="12" fill="#86868b">Mumbai University</text>
+      <text x="24" y="112" class="mono" font-size="9.5" fill="#a1a1aa">Tech Summit Event Lead</text>
+
+      <!-- 10s Sweep Dial + 5.5s Arc (r=38, C=238.76, 83% -> offset 40.6) -->
+      <g transform="translate(362, 74)">
+        <circle r="46" fill="#060608" stroke="#222228" stroke-width="1" />
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="18s" repeatCount="indefinite" />
+          <circle r="38" stroke="#27272a" stroke-width="1.2" stroke-dasharray="1 3" />
+        </g>
+        <circle r="38" stroke="#7dd3fc" stroke-width="2.5" stroke-linecap="round" fill="none"
+                stroke-dasharray="238.76" stroke-dashoffset="40.6" transform="rotate(-90)">
+          <animate attributeName="stroke-dashoffset" values="238.76; 40.6; 40.6; 238.76" keyTimes="0; 0.30; 0.88; 1" dur="5.5s" repeatCount="indefinite" />
+        </circle>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="180" to="540" dur="10s" repeatCount="indefinite" />
+          <line x1="0" y1="-34" x2="0" y2="-43" stroke="#7dd3fc" stroke-width="1.5" />
+        </g>
+        <text y="6" class="sans" font-size="22" fill="#f5f5f7" text-anchor="middle" font-weight="700">8.3</text>
+        <text y="20" class="mono" font-size="7.5" fill="#7dd3fc" text-anchor="middle">CGPA</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ================================================================= -->
+  <!-- 6. OBSERVATORY FOOTER HORIZON (y: 1864–1926)                      -->
+  <!-- ================================================================= -->
+  <line x1="40" y1="1864" x2="920" y2="1864" stroke="#1b1b1f" stroke-width="1" />
+  <rect x="410" y="1863" width="140" height="2" fill="url(#brassBeam)">
+    <animate attributeName="x" values="40; 780; 40" dur="6.5s" repeatCount="indefinite" />
+  </rect>
+
+  <text x="40" y="1904" class="sans" font-size="11" fill="#71717a">Utkarsh Manoj Pandey — Silicon &amp; Systems Observatory</text>
+  <text x="920" y="1904" class="mono" font-size="10" fill="#52525b" text-anchor="end">MANUSCRIPT · NUCLEUS V1 · PLASMA</text>
+</svg>
