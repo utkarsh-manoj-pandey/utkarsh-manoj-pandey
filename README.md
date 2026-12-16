@@ -4,7 +4,11 @@
 <!-- 1. UNIFIED MASTER COMMAND DECK (MAIN PROFILE & ABOUT ME)              -->
 <!-- ===================================================================== -->
 
-<img src="./assets/master_command_deck_pixelstudio.svg" width="900" alt="Utkarsh Manoj Pandey — Pixel Studio" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/master_command_deck_stack_dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/master_command_deck_stack_light.svg" />
+  <img src="./assets/master_command_deck_stack_light.svg" width="900" alt="Utkarsh Manoj Pandey — The Stack, a pixel tower of eight projects" />
+</picture>
 
 <br/><br/>
 
@@ -15,11 +19,19 @@
 <table align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; border: none;">
   <tr align="center" valign="middle" style="border: none;">
     <td align="center" style="border: none; padding: 4px;">
-      <img src="./assets/git_telemetry.svg" width="440" alt="Git Telemetry — 8 projects building" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/git_telemetry_dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/git_telemetry.svg" />
+        <img src="./assets/git_telemetry.svg" width="440" alt="Git Telemetry — 8 projects building" />
+      </picture>
     </td>
     <td align="center" style="border: none; padding: 4px;">
       <a href="https://github.com/utkarsh-manoj-pandey" target="_blank">
-        <img src="https://streak-stats.demolab.com/?user=utkarsh-manoj-pandey&background=FBF3E4&border=2B2540&stroke=2B2540&ring=FF6F59&fire=FFC857&currStreakNum=2B2540&sideNums=2B2540&currStreakLabel=C8423A&sideLabels=5D5578&dates=8A82A6&border_radius=0" width="440" alt="GitHub Contributions &amp; Streak" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=utkarsh-manoj-pandey&background=221C38&border=3B3355&stroke=3B3355&ring=FF6F59&fire=FFC857&currStreakNum=FBF3E4&sideNums=FBF3E4&currStreakLabel=FF6F59&sideLabels=A99FD0&dates=8B86A3&border_radius=0" />
+          <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=utkarsh-manoj-pandey&background=FBF3E4&border=2B2540&stroke=2B2540&ring=FF6F59&fire=FFC857&currStreakNum=2B2540&sideNums=2B2540&currStreakLabel=C8423A&sideLabels=5D5578&dates=8A82A6&border_radius=0" />
+          <img src="https://streak-stats.demolab.com/?user=utkarsh-manoj-pandey&background=FBF3E4&border=2B2540&stroke=2B2540&ring=FF6F59&fire=FFC857&currStreakNum=2B2540&sideNums=2B2540&currStreakLabel=C8423A&sideLabels=5D5578&dates=8A82A6&border_radius=0" width="440" alt="GitHub Contributions &amp; Streak" />
+        </picture>
       </a>
     </td>
   </tr>
